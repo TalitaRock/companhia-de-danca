@@ -1,0 +1,66 @@
+.agenda-page {
+  padding: 2rem;
+}
+
+.agenda-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.calendar-day {
+  padding: 1rem;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.02);
+  min-height: 120px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.calendar-day:hover {
+  background: rgba(0, 0, 0, 0.04);
+  transform: translateY(-2px);
+}
+
+.day-header {
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: var(--text-primary);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.event-card {
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.event-class {
+  background: rgba(216, 27, 96, 0.1);
+  border-left: 3px solid var(--color-primary);
+  color: var(--color-primary);
+}
+
+.event-rehearsal {
+  background: rgba(46, 125, 50, 0.1);
+  border-left: 3px solid var(--color-success);
+  color: var(--color-success);
+}
+
+.event-time {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 2px;
+}

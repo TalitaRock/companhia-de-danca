@@ -1,0 +1,12 @@
+/* App specific styles can go here, but we are using index.css for global utilities and inline/CSS modules for specifics */
+
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+  padding: 32px;
+  max-width: calc(100vw - 280px); /* considering sidebar width */
+}

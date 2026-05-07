@@ -1,0 +1,69 @@
+.financial-page {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.finance-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 32px;
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.01), rgba(216, 27, 96, 0.05));
+}
+
+.action-info h3 {
+  font-size: 1.25rem;
+  margin-bottom: 4px;
+}
+
+.tx-history {
+  padding: 24px 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.tx-history h3 {
+  padding: 0 24px;
+}
+
+.mb-4 { margin-bottom: 24px; }
+.mt-4 { margin-top: 32px; }
+
+.text-success {
+  color: var(--color-success);
+  font-weight: 500;
+}
+
+.billing-summary {
+  padding: 24px;
+}
+
+.summary-items {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.summary-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.strong {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.summary-divider {
+  height: 1px;
+  background: var(--border-color);
+  margin: 8px 0;
+}
+
+.danger-item {
+  background: var(--color-danger-bg);
+  padding: 12px;
+  border-radius: var(--radius-sm);
+}
